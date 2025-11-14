@@ -1,0 +1,5 @@
+import { NextResponse } from "next/server";
+
+export function GET() {
+  return NextResponse.json({ message: "HELLO WORLD" }, { status: 200 });
+}
